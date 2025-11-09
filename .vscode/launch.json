@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Banking App",
+            "request": "launch",
+            "mainClass": "BankingApp",
+            "classPaths": [
+                "${workspaceFolder}/bin",
+                "${workspaceFolder}/lib/mysql-connector-j-8.4.0.jar"
+            ]
+        }
+    ]
+}
